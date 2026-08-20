@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://annan.eu.org/sitemap-index.xml
